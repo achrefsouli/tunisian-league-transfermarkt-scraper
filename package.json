@@ -1,0 +1,34 @@
+{
+  "name": "tunisian-league-transfermarkt-scraper",
+  "version": "1.0.0",
+  "description": "Transfermarkt scraper and dataset builder for Tunisian Ligue Professionnelle 1 players, positions, season squad ratings, managers, and honours (1990-2026)",
+  "type": "module",
+  "main": "scraper.mjs",
+  "scripts": {
+    "scrape": "node scraper.mjs",
+    "collect": "node scraper.mjs --stage=collect",
+    "assemble": "node scraper.mjs --stage=assemble",
+    "positions": "node apply-positions.mjs",
+    "ratings": "node scrape-season-ratings.mjs",
+    "ratings:aggregate": "node scrape-season-ratings.mjs --aggregate",
+    "honours": "node update-club-honours.mjs",
+    "merge": "node merge-players.mjs",
+    "validate": "node validate.mjs",
+    "validate:ratings": "node validate-season-squads.mjs",
+    "validate:honours": "node validate-honours.mjs",
+    "validate:all": "npm run validate && npm run validate:ratings && npm run validate:honours"
+  },
+  "keywords": [
+    "transfermarkt",
+    "scraper",
+    "tunisia",
+    "tunisian-league",
+    "ligue-1",
+    "football",
+    "dataset"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "i18n-iso-countries": "^7.14.0"
+  }
+}

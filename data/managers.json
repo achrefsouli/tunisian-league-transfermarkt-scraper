@@ -1,0 +1,373 @@
+[
+  {
+    "id": "manager:faouzi-benzarti",
+    "name": "Faouzi Benzarti",
+    "names": {
+      "en": "Faouzi Benzarti",
+      "ar": "فوزي البنزرتي",
+      "fr": "Faouzi Benzarti"
+    },
+    "aliases": [],
+    "source": "manual",
+    "stints": [
+      {
+        "clubId": "est",
+        "from": 2017,
+        "to": 2017
+      },
+      {
+        "clubId": "ess",
+        "from": 2014,
+        "to": 2016
+      },
+      {
+        "clubId": "ess",
+        "from": 2018,
+        "to": 2019
+      },
+      {
+        "clubId": "ca",
+        "from": 2011,
+        "to": 2012
+      },
+      {
+        "clubId": "usm",
+        "from": 2021,
+        "to": 2022
+      },
+      {
+        "clubId": "css",
+        "from": 2020,
+        "to": 2020
+      }
+    ]
+  },
+  {
+    "id": "manager:nabil-maaloul",
+    "name": "Nabil Maâloul",
+    "names": {
+      "en": "Nabil Maâloul",
+      "ar": "نبيل معلول",
+      "fr": "Nabil Maâloul"
+    },
+    "aliases": [],
+    "source": "manual",
+    "stints": [
+      {
+        "clubId": "est",
+        "from": 2010,
+        "to": 2012
+      },
+      {
+        "clubId": "est",
+        "from": 2022,
+        "to": 2023
+      }
+    ]
+  },
+  {
+    "id": "manager:mouine-chaabani",
+    "name": "Mouine Chaabani",
+    "names": {
+      "en": "Mouine Chaabani",
+      "ar": "معين الشعباني",
+      "fr": "Mouine Chaabani"
+    },
+    "aliases": [],
+    "source": "manual",
+    "stints": [
+      {
+        "clubId": "est",
+        "from": 2018,
+        "to": 2021
+      },
+      {
+        "clubId": "est",
+        "from": 2023,
+        "to": 2023
+      }
+    ]
+  },
+  {
+    "id": "manager:lassaad-dridi",
+    "name": "Lassaad Dridi",
+    "names": {
+      "en": "Lassaad Dridi",
+      "ar": "لسعد الدريدي",
+      "fr": "Lassaad Dridi"
+    },
+    "aliases": [],
+    "source": "manual",
+    "stints": [
+      {
+        "clubId": "st",
+        "from": 2013,
+        "to": 2015
+      },
+      {
+        "clubId": "cab",
+        "from": 2016,
+        "to": 2017
+      },
+      {
+        "clubId": "css",
+        "from": 2017,
+        "to": 2018
+      },
+      {
+        "clubId": "usm",
+        "from": 2018,
+        "to": 2019
+      },
+      {
+        "clubId": "ca",
+        "from": 2019,
+        "to": 2021
+      }
+    ]
+  },
+  {
+    "id": "manager:ruud-krol",
+    "name": "Ruud Krol",
+    "names": {
+      "en": "Ruud Krol",
+      "ar": "رود كرول",
+      "fr": "Ruud Krol"
+    },
+    "aliases": [],
+    "source": "manual",
+    "stints": [
+      {
+        "clubId": "css",
+        "from": 2012,
+        "to": 2013
+      },
+      {
+        "clubId": "est",
+        "from": 2014,
+        "to": 2014
+      },
+      {
+        "clubId": "ca",
+        "from": 2016,
+        "to": 2016
+      },
+      {
+        "clubId": "css",
+        "from": 2018,
+        "to": 2019
+      }
+    ]
+  },
+  {
+    "id": "manager:mondher-kebaier",
+    "name": "Mondher Kebaier",
+    "names": {
+      "en": "Mondher Kebaier",
+      "ar": "منذر الكبير",
+      "fr": "Mondher Kebaier"
+    },
+    "aliases": [],
+    "source": "manual",
+    "stints": [
+      {
+        "clubId": "ess",
+        "from": 2010,
+        "to": 2013
+      },
+      {
+        "clubId": "cab",
+        "from": 2013,
+        "to": 2013
+      },
+      {
+        "clubId": "asm",
+        "from": 2014,
+        "to": 2015
+      },
+      {
+        "clubId": "est",
+        "from": 2018,
+        "to": 2018
+      },
+      {
+        "clubId": "ca",
+        "from": 2024,
+        "to": 2024
+      }
+    ]
+  },
+  {
+    "id": "manager:khaled-ben-yahia",
+    "name": "Khaled Ben Yahia",
+    "names": {
+      "en": "Khaled Ben Yahia",
+      "ar": "خالد بن يحيى",
+      "fr": "Khaled Ben Yahia"
+    },
+    "aliases": [],
+    "source": "manual",
+    "stints": [
+      {
+        "clubId": "est",
+        "from": 2014,
+        "to": 2014
+      },
+      {
+        "clubId": "st",
+        "from": 2017,
+        "to": 2017
+      },
+      {
+        "clubId": "est",
+        "from": 2018,
+        "to": 2018
+      },
+      {
+        "clubId": "esm",
+        "from": 2020,
+        "to": 2020
+      }
+    ]
+  },
+  {
+    "id": "manager:roger-lemerre",
+    "name": "Roger Lemerre",
+    "names": {
+      "en": "Roger Lemerre",
+      "ar": "روجيه لومير",
+      "fr": "Roger Lemerre"
+    },
+    "aliases": [],
+    "source": "manual",
+    "stints": [
+      {
+        "clubId": "ess",
+        "from": 2013,
+        "to": 2014
+      },
+      {
+        "clubId": "ess",
+        "from": 2018,
+        "to": 2019
+      },
+      {
+        "clubId": "ess",
+        "from": 2021,
+        "to": 2022
+      }
+    ]
+  },
+  {
+    "id": "manager:bertrand-marchand",
+    "name": "Bertrand Marchand",
+    "names": {
+      "en": "Bertrand Marchand",
+      "ar": "برتران مارشان",
+      "fr": "Bertrand Marchand"
+    },
+    "aliases": [],
+    "source": "manual",
+    "stints": [
+      {
+        "clubId": "ca",
+        "from": 2005,
+        "to": 2007
+      },
+      {
+        "clubId": "ess",
+        "from": 2007,
+        "to": 2008
+      },
+      {
+        "clubId": "csc",
+        "from": 2019,
+        "to": 2020
+      },
+      {
+        "clubId": "ca",
+        "from": 2022,
+        "to": 2022
+      }
+    ]
+  },
+  {
+    "id": "manager:lassaad-jarda-chebbi",
+    "name": "Lassaad Jarda Chebbi",
+    "names": {
+      "en": "Lassaad Jarda Chebbi",
+      "ar": "لسعد جردة الشابي",
+      "fr": "Lassaad Jarda Chebbi"
+    },
+    "aliases": [],
+    "source": "manual",
+    "stints": [
+      {
+        "clubId": "usm",
+        "from": 2019,
+        "to": 2021
+      },
+      {
+        "clubId": "ess",
+        "from": 2021,
+        "to": 2022
+      }
+    ]
+  },
+  {
+    "id": "manager:tarek-jarraya",
+    "name": "Tarek Jarraya",
+    "names": {
+      "en": "Tarek Jarraya",
+      "ar": "طارق جراية",
+      "fr": "Tarek Jarraya"
+    },
+    "aliases": [],
+    "source": "manual",
+    "stints": [
+      {
+        "clubId": "usbg",
+        "from": 2020,
+        "to": 2021
+      },
+      {
+        "clubId": "ob",
+        "from": 2022,
+        "to": 2023
+      }
+    ]
+  },
+  {
+    "id": "manager:jalel-kadri",
+    "name": "Jalel Kadri",
+    "names": {
+      "en": "Jalel Kadri",
+      "ar": "جلال القادري",
+      "fr": "Jalel Kadri"
+    },
+    "aliases": [],
+    "source": "manual",
+    "stints": [
+      {
+        "clubId": "jsk",
+        "from": 2012,
+        "to": 2012
+      },
+      {
+        "clubId": "esm",
+        "from": 2014,
+        "to": 2014
+      },
+      {
+        "clubId": "usbg",
+        "from": 2019,
+        "to": 2020
+      },
+      {
+        "clubId": "st",
+        "from": 2020,
+        "to": 2021
+      }
+    ]
+  }
+]

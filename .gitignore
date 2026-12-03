@@ -1,0 +1,44 @@
+# Dependencies & caches
+node_modules/
+.cache/
+repo/
+
+# Logs & temporary scratch outputs
+*.log
+*.html
+tmp*
+attrs.json
+table.json
+player-api.json
+squad-api*.json
+transfers-bulk.json
+th.json
+th.js
+nt.js
+player-performance-*.js.js
+performance-*.json
+
+# Intermediate data backups
+data/*.raw.json
+data/*.backup-*.json
+data/*.before-*.json
+
+# Ad-hoc exploration / calibration scripts
+calibrate-example.mjs
+compare-ratings.mjs
+diagnose-legends.mjs
+explore.mjs
+extract-honours.mjs
+inspect-*.mjs
+legend-priors.mjs
+old-*.mjs
+positions-inspect.mjs
+probe-*.mjs
+prototype-1990s-prior.mjs
+sample-old.mjs
+test-*.mjs
+tm-*.mjs
+tune-ratings.mjs
+validate-output.mjs
+verify-merge.mjs
+wd-managers.mjs

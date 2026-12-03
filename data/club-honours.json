@@ -1,0 +1,440 @@
+[
+  {
+    "competition": "tunisian-league",
+    "season": "1990-91",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "1991-92",
+    "clubId": "ca",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "1992-93",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "1993-94",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "1994-95",
+    "clubId": "css",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "1995-96",
+    "clubId": "ca",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "1996-97",
+    "clubId": "ess",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "1997-98",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "1998-99",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "1999-00",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2000-01",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2001-02",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2002-03",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2003-04",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2004-05",
+    "clubId": "css",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2005-06",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2006-07",
+    "clubId": "ess",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2007-08",
+    "clubId": "ca",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2008-09",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2009-10",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2010-11",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2011-12",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2012-13",
+    "clubId": "css",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2013-14",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2014-15",
+    "clubId": "ca",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2015-16",
+    "clubId": "ess",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2016-17",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2017-18",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2018-19",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2019-20",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2020-21",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2021-22",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2022-23",
+    "clubId": "ess",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-league",
+    "season": "2023-24",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "1990-91",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "1991-92",
+    "clubId": "ca",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "1992-93",
+    "clubId": "ob",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "1993-94",
+    "clubId": "asm",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "1994-95",
+    "clubId": "css",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "1995-96",
+    "clubId": "ess",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "1996-97",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "1997-98",
+    "clubId": "ca",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "1998-99",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "1999-00",
+    "clubId": "ca",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2000-01",
+    "clubId": "cshl",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2002-03",
+    "clubId": "st",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2003-04",
+    "clubId": "css",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2004-05",
+    "clubId": "esz",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2005-06",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2006-07",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2007-08",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2008-09",
+    "clubId": "css",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2009-10",
+    "clubId": "ob",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2010-11",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2011-12",
+    "clubId": "ess",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2012-13",
+    "clubId": "cab",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2013-14",
+    "clubId": "ess",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2014-15",
+    "clubId": "ess",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2015-16",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2016-17",
+    "clubId": "ca",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2017-18",
+    "clubId": "ca",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2018-19",
+    "clubId": "css",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2019-20",
+    "clubId": "usm",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2020-21",
+    "clubId": "css",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2021-22",
+    "clubId": "css",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2022-23",
+    "clubId": "ob",
+    "source": "manual"
+  },
+  {
+    "competition": "tunisian-cup",
+    "season": "2023-24",
+    "clubId": "st",
+    "source": "manual"
+  },
+  {
+    "competition": "caf-champions-league",
+    "season": "1990-91",
+    "clubId": "ca",
+    "source": "manual"
+  },
+  {
+    "competition": "caf-champions-league",
+    "season": "1993-94",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "caf-champions-league",
+    "season": "2006-07",
+    "clubId": "ess",
+    "source": "manual"
+  },
+  {
+    "competition": "caf-champions-league",
+    "season": "2010-11",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "caf-champions-league",
+    "season": "2017-18",
+    "clubId": "est",
+    "source": "manual"
+  },
+  {
+    "competition": "caf-champions-league",
+    "season": "2018-19",
+    "clubId": "est",
+    "source": "manual"
+  }
+]

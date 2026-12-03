@@ -1,0 +1,107 @@
+[
+  {
+    "playerId": "taha-yassine-khenissi",
+    "competition": "caf-champions-league",
+    "season": "2017-18",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "taha-yassine-khenissi",
+    "competition": "caf-champions-league",
+    "season": "2018-19",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "taha-yassine-khenissi",
+    "competition": "tunisian-league",
+    "season": "2017-18",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "anice-badri",
+    "competition": "caf-champions-league",
+    "season": "2017-18",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "anice-badri",
+    "competition": "caf-champions-league",
+    "season": "2018-19",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "anice-badri",
+    "competition": "tunisian-league",
+    "season": "2017-18",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "ghaylen-chaalali",
+    "competition": "caf-champions-league",
+    "season": "2017-18",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "ghaylen-chaalali",
+    "competition": "caf-champions-league",
+    "season": "2018-19",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "youssef-msakni",
+    "competition": "caf-champions-league",
+    "season": "2010-11",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "youssef-msakni",
+    "competition": "tunisian-league",
+    "season": "2010-11",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "oussama-darragi",
+    "competition": "caf-champions-league",
+    "season": "2010-11",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "oussama-darragi",
+    "competition": "tunisian-league",
+    "season": "2010-11",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "ali-maaloul",
+    "competition": "tunisian-league",
+    "season": "2012-13",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "mohamed-amine-ben-amor",
+    "competition": "tunisian-league",
+    "season": "2015-16",
+    "action": "add",
+    "source": "manual"
+  },
+  {
+    "playerId": "hamza-mathlouthi",
+    "competition": "tunisian-cup",
+    "season": "2012-13",
+    "action": "add",
+    "source": "manual"
+  }
+]
